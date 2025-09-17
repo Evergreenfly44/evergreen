@@ -1,0 +1,241 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #ffffff; /* white */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Main Header */
+#main-header {
+  background: #004080; /* dark blue */
+  color: #ffffff;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#main-header h1 {
+  font-size: 32px;
+  margin: 0;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Navigation */
+nav {
+    text-align: center;
+    background: #004080; /* dark blue */
+    padding: 10px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #90eeff; /* light blue hover */
+}
+
+/* Services Section */
+#services {
+  background-color: #ffffff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+#services h2 {
+  color: #004080;
+}
+
+.service-card {
+  background: #ffffff;
+  border: 2px solid #004080;
+  color: #004080;
+}
+
+/* About Section */
+#about {
+  background: #f9f9f9; /* subtle gray to contrast white */
+}
+
+/* Why Choose Us Section */
+#why-choose-us {
+  background: #004080; /* dark blue */
+  color: #ffffff;
+}
+
+.choose-item {
+  background: #ffffff;
+  color: #004080;
+}
+
+/* Cards (Gallery, etc.) */
+.card {
+    background: #ffffff;
+    border: 2px solid #004080;
+}
+/* Gallery Grid */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+.gallery img {
+    width: 100px;   /* change number to make smaller/larger */
+    height: auto;   /* keeps the aspect ratio */
+    border-radius: 10px; /* optional: rounded corners */
+}
+
+/* Gallery grid layout */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); /* 180px wide each */
+    gap: 20px; /* space between cards */
+    padding: 20px;
+    justify-items: center;
+}
+
+/* Each card (image + text) */
+.gallery .card {
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.gallery .card:hover {
+    transform: scale(1.05);
+}
+
+/* Images */
+.gallery img {
+    width: 150px;   /* makes all images smaller */
+    height: 100px;  /* keeps a uniform height */
+    object-fit: cover; /* crops neatly if aspect ratio differs */
+    border-radius: 8px;
+}
+/* Gallery grid */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* flexible columns */
+    gap: 20px;
+    padding: 20px;
+    justify-items: center;
+}
+
+/* Card container */
+.gallery .card {
+    background: #fff;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Images - force same size */
+.gallery img {
+    width: 200px;    /* fixed width */
+    height: 150px;   /* fixed height */
+    object-fit: cover; /* crops neatly to fit box */
+    border-radius: 8px;
+}
+.circle-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px; /* spacing between images */
+  justify-content: center; /* center them nicely */
+}
+
+.circle-images img {
+  width: 120px;        /* small size */
+  height: 120px;       /* make it equal width & height */
+  border-radius: 50%;  /* makes it circular */
+  object-fit: cover;   /* crops image neatly inside circle */
+  border: 3px solid #007429; /* optional: green border to match your theme */
+}.circle-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.circle-images img {
+  width: 140px;       /* small size */
+  height: 140px;      /* equal width & height */
+  border-radius: 50%; /* perfect circle */
+  object-fit: cover;  /* keeps aspect ratio */
+  border: 3px solid #007429; /* optional: green border */
+  transition: transform 0.3s ease; /* smooth hover */
+}
+
+.circle-images img:hover {
+  transform: scale(1.1); /* zoom in on hover */
+}
+.logo-circle {
+  width: 120px;        /* smaller size */
+  height: 120px;       /* keep equal width/height */
+  border-radius: 50%;  /* makes it circular */
+  object-fit: cover;   /* ensures logo fits neatly */
+  border: 3px solid #007429; /* optional: green border */
+  margin-bottom: 15px; /* space below logo */
+}
+.explore-container {
+  display: flex;
+  align-items: center;      /* vertically aligns image and text */
+  justify-content: center;  /* keeps them centered horizontally */
+  gap: 20px;                /* space between image and text */
+  flex-wrap: wrap;          /* makes it responsive on smaller screens */
+}
+
+.circle-main {
+  width: 150px; 
+  height: 150px;
+  border-radius: 50%;       /* circular */
+  object-fit: cover;        /* neat crop */
+  border: 3px solid #007429; /* optional: evergreen border */
+}
+.explore-container {
+  display: flex;
+  align-items: center;       /* keeps image & text aligned vertically */
+  justify-content: flex-start; /* pushes everything to the left */
+  gap: 20px;                 /* spacing between image and text */
+  flex-wrap: wrap;           /* responsive for smaller screens */
+}
+
+.circle-main {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%; 
+  object-fit: cover;
+  border: 3px solid #007429; 
+}
+

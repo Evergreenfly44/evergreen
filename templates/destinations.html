@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - Evergreen Fly Logistic Ventures Ltd</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+	<section id="services" style="background-color:#007429;text-align:center;">
+        <h1>Popular Destinations 🌍</h1>
+        <nav>
+            <a href="/">Home</a> |
+            <a href="/destinations">Destinations</a> |
+            <a href="/about">About</a> |
+            <a href="/contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+	<section id="services" style="background-color:#f1f1f1;">
+        <section class="gallery">
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/italy.jpg') }}" alt="Italy">
+                <p>Italy 🇮🇹</p>
+            </div>
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/france.jpg') }}" alt="France">
+                <p>France 🇫🇷</p>
+            </div>
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/kuwait.jpg') }}" alt="Kuwait">
+                <p>Kuwait 🇰🇼</p>
+            </div>
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/australia.jpg') }}" alt="Australia Visa">
+                <p>Australian Working Visa 🇦🇺</p>
+            </div>
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/brazil.jpg') }}" alt="Brazil">
+                <p>Brazil 🇧🇷</p>
+            </div>
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/newzealand.jpg') }}" alt="New Zealand">
+                <p>New Zealand 🇳🇿</p>
+            </div>
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/bulgaria.jpg') }}" alt="Bulgaria">
+                <p>Bulgaria 🇧🇬</p>
+            </div>
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/china.jpg') }}" alt="China">
+                <p>China 🇨🇳</p>
+            </div>
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/japan.jpg') }}" alt="Japan">
+                <p>Japan 🇯🇵</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
+
+
